@@ -1,4 +1,9 @@
-No AI License
+No AI License (Addendum)
 
-1.Resources cannot be used for AI training
-2.You can't use AI to allocate resources to your own projects
+This license specifically restricts the use of this project's resources (including but not limited to artwork, textures, models, audio, code, and documentation) by Artificial Intelligence (AI) and Machine Learning (ML) systems. It applies in addition to, and takes precedence over, any other license or copyright terms (such as All Rights Reserved) governing this project.
+
+1. No AI Training or Data Mining
+No part of these resources may be used for training, fine-tuning (including LoRA, DreamBooth, or similar methods), testing, or validating any AI or ML models, nor may they be included in any public or private dataset. The copyright holder expressly reserves all rights regarding Text and Data Mining (TDM), including under Article 4(3) of the EU Directive 2019/790.
+
+2. No AI-Assisted Reuse or Adaptation
+You may not input these resources into any AI system to extract styles, generate derivative works (e.g., via img2img, inpainting, ControlNet, or AI upscaling/rewriting), or use AI tools to adapt, allocate, or integrate these resources into your own or third-party projects.
